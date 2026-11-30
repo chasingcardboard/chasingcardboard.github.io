@@ -3,8 +3,8 @@
  "metadata": {
   "source": "Google My Maps",
   "mapId": "1ju0kdl9k6ywr8_twlcGeFlxBjfor9uU",
-  "generated": "2026-11-30T19:50:13+00:00",
-  "count": 300,
+  "generated": "2026-11-30T19:58:51+00:00",
+  "count": 301,
   "categories": [
    {
     "slug": "independent",
@@ -12,7 +12,7 @@
    },
    {
     "slug": "chain",
-    "count": 68
+    "count": 69
    },
    {
     "slug": "occasional",
@@ -1408,6 +1408,23 @@
     "layer": "Retail Chains",
     "notes": "Geek Retreat local game store, café & TCG community hub. Email: burtonupontrent.manager@geek-retreat.com",
     "url": "https://geek-retreat.com/stores/burton-upon-trent"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.469952,
+     51.737873
+    ]
+   },
+   "properties": {
+    "name": "Geek Retreat Chelmsford",
+    "category": "chain",
+    "layer": "Retail Chains",
+    "notes": "Geek Retreat local game store, café & TCG community hub. Tel: +441245290264 | Email: chelmsford.manager@geek-retreat.com",
+    "url": "https://geek-retreat.com/stores/chelmsford"
    }
   },
   {
