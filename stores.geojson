@@ -3,8 +3,8 @@
  "metadata": {
   "source": "Google My Maps",
   "mapId": "1ju0kdl9k6ywr8_twlcGeFlxBjfor9uU",
-  "generated": "2026-11-30T19:59:54+00:00",
-  "count": 303,
+  "generated": "2026-11-30T20:00:27+00:00",
+  "count": 304,
   "categories": [
    {
     "slug": "independent",
@@ -12,7 +12,7 @@
    },
    {
     "slug": "chain",
-    "count": 71
+    "count": 72
    },
    {
     "slug": "occasional",
@@ -1474,6 +1474,23 @@
     "name": "Geek Retreat Harlow",
     "category": "chain",
     "layer": "Retail Chains"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.542189,
+     53.993915
+    ]
+   },
+   "properties": {
+    "name": "Geek Retreat Harrogate",
+    "category": "chain",
+    "layer": "Retail Chains",
+    "notes": "Geek Retreat local game store, café & TCG community hub. Tel: +447345537460 | Email: harrogate.store@geek-retreat.com",
+    "url": "https://geek-retreat.com/stores/harrogate"
    }
   },
   {
