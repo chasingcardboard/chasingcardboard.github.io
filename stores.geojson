@@ -3,12 +3,12 @@
  "metadata": {
   "source": "Google My Maps",
   "mapId": "1ju0kdl9k6ywr8_twlcGeFlxBjfor9uU",
-  "generated": "2026-11-30T19:49:31+00:00",
-  "count": 298,
+  "generated": "2026-11-30T19:49:53+00:00",
+  "count": 299,
   "categories": [
    {
     "slug": "independent",
-    "count": 219
+    "count": 220
    },
    {
     "slug": "chain",
@@ -2172,6 +2172,21 @@
    },
    "properties": {
     "name": "NK Collectibles",
+    "category": "independent",
+    "layer": "Independent Stores"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.558302,
+     54.526715
+    ]
+   },
+   "properties": {
+    "name": "Northbound Cards",
     "category": "independent",
     "layer": "Independent Stores"
    }
