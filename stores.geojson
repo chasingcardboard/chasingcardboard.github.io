@@ -3,8 +3,8 @@
  "metadata": {
   "source": "Google My Maps",
   "mapId": "1ju0kdl9k6ywr8_twlcGeFlxBjfor9uU",
-  "generated": "2026-11-30T19:49:53+00:00",
-  "count": 299,
+  "generated": "2026-11-30T19:50:13+00:00",
+  "count": 300,
   "categories": [
    {
     "slug": "independent",
@@ -12,7 +12,7 @@
    },
    {
     "slug": "chain",
-    "count": 67
+    "count": 68
    },
    {
     "slug": "occasional",
@@ -1391,6 +1391,23 @@
     "layer": "Retail Chains",
     "notes": "Geek Retreat local game store, café & TCG community hub. Tel: +447943622350 | Email: blackburn.manager@geek-retreat.com",
     "url": "https://geek-retreat.com/stores/blackburn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.630265,
+     52.802157
+    ]
+   },
+   "properties": {
+    "name": "Geek Retreat Burton-upon-Trent",
+    "category": "chain",
+    "layer": "Retail Chains",
+    "notes": "Geek Retreat local game store, café & TCG community hub. Email: burtonupontrent.manager@geek-retreat.com",
+    "url": "https://geek-retreat.com/stores/burton-upon-trent"
    }
   },
   {
